@@ -1,0 +1,10 @@
+# Workspace-only files (sweep bookkeeping, not part of the entry)
+DESIGN-BRIEF.md
+requirements.json
+verify.sh
+worker-task-prompt.md
+bundle.tar.gz
+muse-usage.jsonl
+PARENT-FINISH.md
+STATUS.md
+submission_receipt.md
