@@ -31,6 +31,9 @@ def main():
     if "\n" in line or "\r" in line:
         print("review must be one line", file=sys.stderr)
         return 1
+    if not line.isprintable():
+        print("review must hold printable characters only", file=sys.stderr)
+        return 1
     folder = out_dir()
     os.makedirs(folder, exist_ok=True)
     path = os.path.join(folder, OUT_NAME)
